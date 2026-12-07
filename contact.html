@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Biryani By Kilo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/bbk-logo.png" alt="Biryani By Kilo logo">
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Contact Us</h1>
+        <p>We would be happy to hear from you.</p>
+    </section>
+
+    <section class="contact-section section-padding">
+
+        <div class="contact-details">
+            <h2>Visit Our Outlet</h2>
+
+            <div class="contact-info">
+                <h3>Address</h3>
+                <p>
+                    Pratap Building, N-79, First Floor,
+                    Connaught Circus, New Delhi - 110001
+                </p>
+            </div>
+
+            <div class="contact-info">
+                <h3>Customer Care</h3>
+                <p><a href="tel:18002122212">1800 212 2212</a></p>
+            </div>
+
+            <a class="btn"
+               href="https://www.google.com/maps/search/?api=1&query=Biryani+By+Kilo+Connaught+Place+New+Delhi"
+               target="_blank">
+                GET DIRECTIONS
+            </a>
+        </div>
+
+        <div class="contact-form-box">
+            <h2>Send an Enquiry</h2>
+
+            <form id="enquiryForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn">SUBMIT ENQUIRY</button>
+                <p id="formMessage"></p>
+            </form>
+
+            <p class="form-note">
+                This is a demonstration form for the college project.
+                It does not send information to the restaurant.
+            </p>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <img src="images/bbk-logo.png" alt="Biryani By Kilo" class="footer-logo">
+    <p>Authentic flavours. Traditional dum cooking.</p>
+    <p>Customer Care: 1800 212 2212</p>
+    <p class="copyright">© 2026 Biryani By Kilo | College Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

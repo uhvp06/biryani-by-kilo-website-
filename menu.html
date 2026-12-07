@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Biryani By Kilo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/bbk-logo.png" alt="Biryani By Kilo logo">
+        </a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="active" href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-heading">
+        <p class="eyebrow">EXPLORE OUR FOOD</p>
+        <h1>Our Menu</h1>
+        <p>Discover biryanis, kebabs and other favourites.</p>
+    </section>
+
+    <section class="menu-section section-padding">
+
+        <div class="menu-filters">
+            <button class="filter-btn active" onclick="filterMenu('all', this)">All</button>
+            <button class="filter-btn" onclick="filterMenu('biryani', this)">Biryani</button>
+            <button class="filter-btn" onclick="filterMenu('kebab', this)">Kebabs & Starters</button>
+            <button class="filter-btn" onclick="filterMenu('veg', this)">Vegetarian</button>
+            <button class="filter-btn" onclick="filterMenu('dessert', this)">Desserts</button>
+        </div>
+
+        <div class="food-grid">
+
+            <div class="food-card menu-item" data-category="biryani">
+                <img src="images/chicken-biryani.jpg" alt="Chicken biryani">
+                <div class="food-card-content">
+                    <span class="food-tag">NON-VEG</span>
+                    <h3>Chicken Hyderabadi Dum Biryani</h3>
+                    <p>Chicken and aromatic rice cooked in traditional dum style.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+            <div class="food-card menu-item" data-category="biryani">
+                <img src="images/mutton-biryani.jpg" alt="Mutton biryani">
+                <div class="food-card-content">
+                    <span class="food-tag">NON-VEG</span>
+                    <h3>Mutton Hyderabadi Dum Biryani</h3>
+                    <p>A rich preparation of mutton, rice and aromatic spices.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+            <div class="food-card menu-item" data-category="biryani veg">
+                <img src="images/paneer-biryani.jpg" alt="Veg biryani">
+                <div class="food-card-content">
+                    <span class="food-tag veg">VEG</span>
+                    <h3>Veg Hyderabadi Biryani</h3>
+                    <p>Flavourful rice prepared with vegetables and spices.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+            <div class="food-card menu-item" data-category="kebab">
+                <img src="images/galouti-kebab.jpg" alt="Galouti kebab">
+                <div class="food-card-content">
+                    <span class="food-tag">NON-VEG</span>
+                    <h3>Mutton Galouti Kebab</h3>
+                    <p>A classic kebab inspired by Lucknow's food traditions.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+            <div class="food-card menu-item" data-category="kebab veg">
+                <img src="images/paneer-65.jpg" alt="Paneer starter">
+                <div class="food-card-content">
+                    <span class="food-tag veg">VEG</span>
+                    <h3>Paneer 65</h3>
+                    <p>A spicy paneer starter with a flavourful coating.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+            <div class="food-card menu-item" data-category="dessert">
+                <img src="images/matka-phirni.jpg" alt="Matka phirni">
+                <div class="food-card-content">
+                    <span class="food-tag veg">VEG</span>
+                    <h3>Matka Phirni</h3>
+                    <p>A traditional Indian dessert served in a clay pot.</p>
+                    <p class="price">Price: Check official menu</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="menu-disclaimer">
+            Menu items and prices may vary by outlet. Please confirm
+            current availability with the restaurant.
+        </p>
+
+    </section>
+</main>
+
+<footer>
+    <img src="images/bbk-logo.png" alt="Biryani By Kilo" class="footer-logo">
+    <p>Authentic flavours. Traditional dum cooking.</p>
+    <p>Customer Care: 1800 212 2212</p>
+    <p class="copyright">© 2026 Biryani By Kilo | College Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

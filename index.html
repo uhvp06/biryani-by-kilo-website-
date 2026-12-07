@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biryani By Kilo | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <img src="images/bbk-logo.png" alt="Biryani By Kilo logo">
+        </a>
+
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">THE ART OF DUM</p>
+            <h1>Good Food.<br>Great Biryani.</h1>
+            <p>
+                Experience the rich flavours of authentic
+                dum-cooked biryani, prepared with aromatic
+                rice, spices and traditional cooking methods.
+            </p>
+            <a href="menu.html" class="btn">EXPLORE OUR MENU</a>
+        </div>
+    </section>
+
+    <!-- OFFER BANNER -->
+    <section class="offer-banner">
+        <div class="offer-content">
+            <p class="offer-label">A SPECIAL TREAT FOR YOU</p>
+            <h2>Your First Biryani Order</h2>
+            <h3>FLAT ₹175 OFF</h3>
+            <p>Enjoy authentic dum-cooked biryani and make your first order special!</p>
+            <p class="offer-note">*Subject to official offer terms and availability.</p>
+            <a href="https://biryanibykilo.com/" target="_blank" class="offer-button">
+                ORDER NOW
+            </a>
+        </div>
+
+        <div class="offer-image">
+            <img src="images/chicken-biryani.jpg" alt="Biryani">
+        </div>
+    </section>
+
+    <section class="intro section-padding">
+        <p class="eyebrow">A TASTE OF TRADITION</p>
+        <h2>More Than Just Biryani</h2>
+        <p>
+            Biryani By Kilo brings together traditional recipes,
+            aromatic spices and the dum cooking technique.
+            From the flavours of Hyderabad to Lucknow and Kolkata,
+            every style has its own story.
+        </p>
+        <a href="about.html" class="text-link">DISCOVER OUR STORY →</a>
+    </section>
+
+    <section class="featured section-padding">
+        <p class="eyebrow">FROM OUR KITCHEN</p>
+        <h2>Explore Our Favourites</h2>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <img src="images/chicken-biryani.jpg" alt="Chicken biryani">
+                <div class="food-card-content">
+                    <h3>Chicken Hyderabadi Dum Biryani</h3>
+                    <p>Fragrant rice layered with flavourful chicken and spices.</p>
+                    <span class="food-tag">NON-VEG</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/mutton-biryani.jpg" alt="Mutton biryani">
+                <div class="food-card-content">
+                    <h3>Mutton Hyderabadi Dum Biryani</h3>
+                    <p>A rich biryani preparation with traditional spices.</p>
+                    <span class="food-tag">NON-VEG</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/paneer-biryani.jpg" alt="Vegetarian biryani">
+                <div class="food-card-content">
+                    <h3>Veg Hyderabadi Biryani</h3>
+                    <p>Aromatic rice cooked with vegetables and spices.</p>
+                    <span class="food-tag veg">VEG</span>
+                </div>
+            </div>
+
+        </div>
+
+        <a href="menu.html" class="btn">VIEW FULL MENU</a>
+    </section>
+
+    <section class="brand-strip">
+        <h2>Slow Cooked. Richly Flavoured.</h2>
+        <p>Discover the traditional art of dum cooking.</p>
+    </section>
+
+    <section class="reviews section-padding">
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews-section">
+
+    <div class="reviews-heading">
+        <p class="eyebrow">WHAT PEOPLE SAY</p>
+        <h2>Words From Our Food Lovers</h2>
+        <p>A little love for good food and great experiences.</p>
+    </div>
+
+    <div class="review-controls">
+        <button onclick="scrollReviews(-1)" aria-label="Previous reviews">&#8592;</button>
+        <button onclick="scrollReviews(1)" aria-label="Next reviews">&#8594;</button>
+    </div>
+
+    <div class="reviews-container" id="reviewsContainer">
+
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Siddhee Jain</h3>
+            <p>"The flavours, aroma and presentation make this a lovely biryani experience."</p>
+            <span></span>
+        </div>
+
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Vishnu Prakash</h3>
+            <p>"A great option for anyone who enjoys traditional biryani and rich spices."</p>
+            <span></span>
+        </div>
+
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Ankana Mehrotra</h3>
+            <p>"Loved the idea of traditional handi-style biryani. A memorable food experience."</p>
+            <span></span>
+        </div>
+
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Yash Mundra</h3>
+            <p>"The variety of biryani and kebabs makes the menu worth exploring."</p>
+            <span></span>
+        </div>
+
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <h3>Mishika Mehrotra</h3>
+            <p>"A lovely choice for people who enjoy authentic Indian flavours."</p>
+            <span>
+        </div>
+
+    </div>
+
+    <p c
+    </p>
+
+</section>
+
+        <p class="eyebrow">YOUR EXPERIENCE MATTERS</p>
+        <h2>Made for Biryani Lovers</h2>
+        <p>
+            Visit Biryani By Kilo and explore its range of
+            biryanis, kebabs and other dishes.
+        </p>
+    </section>
+
+    <section class="location-section">
+        <h2>Visit Our Connaught Place Outlet</h2>
+        <p>Pratap Building, N-79, First Floor, Connaught Circus, New Delhi - 110001</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Biryani+By+Kilo+Connaught+Place+New+Delhi"
+           target="_blank" class="btn">GET DIRECTIONS</a>
+    </section>
+
+</main>
+
+<footer>
+    <img src="images/bbk-logo.png" alt="Biryani By Kilo" class="footer-logo">
+    <p>Authentic flavours. Traditional dum cooking.</p>
+    <p>Customer Care: 1800 212 2212</p>
+    <p class="copyright">© 2026 Biryani By Kilo | College Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
